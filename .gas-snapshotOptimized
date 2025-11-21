@@ -1,0 +1,4 @@
+CounterTest:test_depositOutsideRange(uint256) (runs: 261, μ: 136987, ~: 137031)
+CounterTest:test_depositWithinRange(uint256,uint256) (runs: 261, μ: 115797, ~: 115896)
+CounterTest:test_multipleDepositsAndWithdrawals() (gas: 2189820)
+CounterTest:test_unregisterDeposit(uint256) (runs: 261, μ: 124895, ~: 124245)
